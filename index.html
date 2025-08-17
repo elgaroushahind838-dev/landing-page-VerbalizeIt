@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verbalizelt</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap">
+</head>
+<body>
+    <div class="header-container">
+    <header>
+        <a href="#Verbalizelt" class="logo">Verbalizelt</a> 
+        <nav>
+            <ul>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="register-btn">Register</button>
+          <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </header>
+</div>
+    <div class="line"></div>
+   <!--part1 -->
+   <div class="part1">
+  <div class="left-section hidden">
+    <h1 class="hidden">We make you<br>learn language<br>easily!</h1>
+    <p class="hidden">We help you learn language easily, with small lessons, you'll
+      earn points and unlock new levels while improving your real-world
+      communications.</p>
+
+    <div class="email-form hidden">
+      <input type="text" placeholder="Enter your email" class="email-input">
+      <button class="get-started-btn">Get Started</button>
+    </div>
+
+    <div class="container2">
+      <div class="avatars hidden">
+        <img src="image/Ellipse1.png">
+        <img src="image/Ellipse2.png">
+        <img src="image/Ellipse3.png">
+        <img src="image/Ellipse4.png">
+        <div class="circle">2m</div>
+      </div>
+      <div class="text hidden">
+        <h2>Students Inroll</h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="right-section hidden">
+    <img src="image/mobile.png" class="image1 hidden">
+    <div class="img-link hidden">
+      <a href="##viza">
+        <img src="image/visa.png" class="image-part">
+      </a>
+      <a href="##spotify">
+        <img src="image/spotify.png" class="image-part">
+      </a>
+      <a href="##linled">
+        <img src="image/linked.png" class="image-part">
+      </a>
+      <a href="##zoom">
+        <img src="image/zoom.png" class="image-part">
+      </a>
+    </div>
+  </div>
+</div>
+<div class="line2"></div>
+<!--part2 -->
+    <div class="part2">
+        <div class="left-section2">
+            <h1>Why you`ll love learning
+                with Verbalizelt</h1>
+                <div class="square">
+                    <h1>Make progress Quickly</h1>
+                    <p>Combining the best of all and language science, lessons are
+                        tailored to help you learn at just the right level and place.</p>
+                    <img src="image/Make-progress .png" >
+                </div>
+        </div>
+        <div class="right-section2">
+            <p>Reach your goals  your whay with features
+                designed for the fastets, most fun way to learn a 
+                language.</p>
+                <div class="square2">
+                    <h1 >Personalized Learning</h1>
+                    <p>Research shows our courses effectively and
+                        efficency teach reading, listening and speak skills.</p>
+                    <img src="image/Personalized.png" >
+                </div>
+        </div>
+    </div>
+<!--part3 -->
+    <div class="center-section">
+        <h1>Learn a new language the fun way</h1>
+        <p>Reach your language goals fast with the world`s #1 education app</p>
+        <img src= image/app.png  class="main-image">
+    </div>
+    <div class="three-sections">
+        <div class="section">
+            <h1>4.5k+</h1>
+            <p>Daily register from new users</p>
+        </div>
+        <div class="section">
+            <h1>1.5k+</h1>
+            <p>Language In the world</p>
+        </div>
+        <div class="section">
+            <h1>1000+</h1>
+            <p>Total learners in the world</p>
+        </div>
+    </div>
+<!--part4 -->
+    <div class="container">
+        <div>
+        <h1>Learn a new language for
+             free download the app Now!</h1>
+            </div>
+        <div class="buttons">
+            <a href="#" class="app-btn">
+                <img src="image/appstore.png" alt="Download on the App Store">
+            </a>
+            <a href="#" class="app-btn">
+                <img src="image/googleplay.png" alt="Get it on Google Play">
+            </a>
+        </div>
+    </div>
+    <!--footer part5 -->
+        <div class="footer">
+            <div class="left-side">
+                <div class="text-content">
+                    <h1>VerbalizeIt</h1>
+                    <p>Learning is a global training provider
+                    based across the UK that specialises 
+                    in accredited and bespoke training
+                     courses.</p>
+                </div>
+            </div>
+            <div class="right-side">
+                <div class="links">
+                    <a href="#">About Us</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Service</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Become a Partner</a>          
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="line3"></div>
+        <div class="son">
+            <p>Privacy Policy | Terms & Conditions | Cookies Policy </p>
+        </div>
+    </div> 
+
+    <script>
+      // hamburger menu 
+  document.addEventListener('DOMContentLoaded', function () {
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.querySelector('nav ul');
+
+    menuToggle.addEventListener('click', function () {
+      navMenu.classList.toggle('show');
+    });
+  });
+// part1 actions
+  window.addEventListener('DOMContentLoaded', () => {
+    const hiddenEls = document.querySelectorAll('.hidden');
+    
+    hiddenEls.forEach((el, index) => {
+      setTimeout(() => {
+        el.classList.add('show');
+      }, index * 200);
+    });
+  });
+// part2 actions
+  function handleScrollAnimation() {
+    const elements = document.querySelectorAll('.square, .square2');
+    elements.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      const windowHeight = window.innerHeight || document.documentElement.clientHeight;
+      if (rect.top <= windowHeight && rect.bottom >= 0) {
+        el.classList.add('active');
+      } else {
+        el.classList.remove('active'); 
+      }
+    });
+  }
+  window.addEventListener('scroll', handleScrollAnimation);
+  window.addEventListener('load', handleScrollAnimation);
+// part3 actions
+  function animateNumbers() {
+    const sections = document.querySelectorAll('.three-sections .section');
+    sections.forEach(section => {
+      const rect = section.getBoundingClientRect();
+      const windowHeight = window.innerHeight || document.documentElement.clientHeight;
+      if (rect.top <= windowHeight && rect.bottom >= 0) {
+        section.classList.add('active');
+        const numberElement = section.querySelector('h1');
+        const targetText = numberElement.innerText;
+        const targetNumber = parseInt(targetText.replace(/[^\d]/g, ''));
+        const suffix = targetText.replace(/\d+/g, ''); 
+        if (!numberElement.classList.contains('counted')) {
+          numberElement.classList.add('counted');
+          let current = 0;
+          const duration = 1500; 
+          const increment = targetNumber / (duration / 16); 
+          const counter = setInterval(() => {
+            current += increment;
+            if (current >= targetNumber) {
+              numberElement.innerText = targetNumber + suffix;
+              clearInterval(counter);
+            } else {
+              numberElement.innerText = Math.floor(current) + suffix;
+            }
+          }, 16); 
+        }
+      } else {
+        const numberElement = section.querySelector('h1');
+        numberElement.classList.remove('counted');
+      }
+    });
+  }
+  window.addEventListener('scroll', animateNumbers);
+  window.addEventListener('load', animateNumbers);
+</script>
+</body>
+</html>
